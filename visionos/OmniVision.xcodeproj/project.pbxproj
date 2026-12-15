@@ -1,0 +1,25 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+		A10000000000000000000001 /* OmniVision.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OmniVision.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000002 /* Info exception */ = {isa = PBXFileSystemSynchronizedBuildFileExceptionSet; membershipExceptions = (Resources/Info.plist, ); target = A10000000000000000000006; };
+		A10000000000000000000003 /* OmniVision */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (A10000000000000000000002, ); path = OmniVision; sourceTree = "<group>"; };
+		A10000000000000000000004 = {isa = PBXGroup; children = (A10000000000000000000003, A10000000000000000000005, ); sourceTree = "<group>"; };
+		A10000000000000000000005 /* Products */ = {isa = PBXGroup; children = (A10000000000000000000001, ); name = Products; sourceTree = "<group>"; };
+		A10000000000000000000006 /* OmniVision */ = {isa = PBXNativeTarget; buildConfigurationList = A1000000000000000000000E; buildPhases = (A10000000000000000000007, A10000000000000000000008, A10000000000000000000009, ); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (A10000000000000000000003, ); name = OmniVision; packageProductDependencies = (); productName = OmniVision; productReference = A10000000000000000000001; productType = "com.apple.product-type.application"; };
+		A10000000000000000000007 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A10000000000000000000008 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A10000000000000000000009 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A1000000000000000000000A /* Project */ = {isa = PBXProject; attributes = {LastUpgradeCheck = 2720; }; buildConfigurationList = A1000000000000000000000B; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ); mainGroup = A10000000000000000000004; minimizedProjectReferenceProxies = 1; preferredProjectObjectVersion = 77; productRefGroup = A10000000000000000000005; projectDirPath = ""; projectRoot = ""; targets = (A10000000000000000000006, ); };
+		A1000000000000000000000B = {isa = XCConfigurationList; buildConfigurations = (A1000000000000000000000C, A1000000000000000000000D, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A1000000000000000000000C /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = xros; XROS_DEPLOYMENT_TARGET = 2.0; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; DEBUG_INFORMATION_FORMAT = dwarf; ONLY_ACTIVE_ARCH = YES; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; }; name = Debug; };
+		A1000000000000000000000D /* Release */ = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = xros; XROS_DEPLOYMENT_TARGET = 2.0; SWIFT_VERSION = 5.0; SWIFT_COMPILATION_MODE = wholemodule; }; name = Release; };
+		A1000000000000000000000E = {isa = XCConfigurationList; buildConfigurations = (A1000000000000000000000F, A10000000000000000000010, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A1000000000000000000000F /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = OmniVision; PRODUCT_BUNDLE_IDENTIFIER = research.omnivision; INFOPLIST_FILE = OmniVision/Resources/Info.plist; GENERATE_INFOPLIST_FILE = NO; TARGETED_DEVICE_FAMILY = 7; SUPPORTED_PLATFORMS = "xros xrsimulator"; CODE_SIGN_STYLE = Automatic; }; name = Debug; };
+		A10000000000000000000010 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {PRODUCT_NAME = OmniVision; PRODUCT_BUNDLE_IDENTIFIER = research.omnivision; INFOPLIST_FILE = OmniVision/Resources/Info.plist; GENERATE_INFOPLIST_FILE = NO; TARGETED_DEVICE_FAMILY = 7; SUPPORTED_PLATFORMS = "xros xrsimulator"; CODE_SIGN_STYLE = Automatic; }; name = Release; };
+	};
+	rootObject = A1000000000000000000000A;
+}

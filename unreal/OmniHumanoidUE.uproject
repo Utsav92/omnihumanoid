@@ -1,0 +1,13 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.8",
+	"Category": "",
+	"Description": "OmniHumanoid kitchen scene (content-only)",
+	"Plugins": [
+		{"Name": "PythonScriptPlugin", "Enabled": true},
+		{"Name": "EditorScriptingUtilities", "Enabled": true},
+		{"Name": "SequencerScripting", "Enabled": true},
+		{"Name": "MovieRenderPipeline", "Enabled": true},
+		{"Name": "LevelSequenceEditor", "Enabled": true}
+	]
+}

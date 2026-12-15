@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+node_modules/
+*.zip
+*.pt
+*.npz
+Saved/
+Content/
