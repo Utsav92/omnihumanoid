@@ -62,3 +62,7 @@ Licences: Menagerie G1 BSD-3-Clause (Unitree); DINOv2 weights Apache-2.0 (timm).
 - **Speed-ups** (`carry_pair.py --sp 1.6 --wt 0.6 --wfree 0.8 --wcarry 0.5 --stand_dx=-0.03`): green trip 71 s -> 57 s. A torso-twist variant (`--twist 1`) halves walking steps but delivered 7/12 and gave no time gain, so it is not used. Safety limits (pelvis height, COM error 0.15 m, wrist force 120 N) are unchanged.
 - **Rendering pipeline:** `scripts/export_blender.py` + `scripts/blender_render2.py` (Blender Cycles; with `UE_EXPORT=dir` it exports FBX parts, a material manifest and per-frame poses/camera) -> `unreal/s1_import.py`, `s2_scene.py`, `s4_cfg.py` (content-only UE project, Movie Render Queue) -> `scripts/assemble_blender2.py`. Requires Blender 5.x, UE 5.8 and Xcode's Metal toolchain. Trained policies, recordings and UE content are not in this repo (retrain, or re-export).
 - Simulation only. Tactile readings are simulated contacts.
+
+## License
+
+MIT for the code in this repository (see `LICENSE`). The Unitree G1 model files in `omni/assets/` keep their own licence (`omni/assets/LICENSE`, BSD-3 from MuJoCo Menagerie).
